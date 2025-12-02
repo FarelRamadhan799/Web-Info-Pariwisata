@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Info Pariwisata Indonesia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">Info Pariwisata Indonesia</div>
+      <nav class="nav">
+        <button id="btnHome" class="nav-btn">Home</button>
+
+        <div class="nav-dropdown">
+  <button id="btnKategori" class="nav-btn">Kategori ▾</button>
+  <div class="dropdown hide" id="kategoriMenu">
+    <button class="kategori-btn" data-kategori="semua">Semua</button>
+    <button class="kategori-btn" data-kategori="alam">Alam</button>
+    <button class="kategori-btn" data-kategori="religi">Religi</button>
+    <button class="kategori-btn" data-kategori="budaya">Budaya</button>
+  </div>
+</div>
+
+
+        <button id="btnFav" class="nav-btn">Favorite</button>
+        <button id="btnKontak" class="nav-btn">Kontak</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner container">
+      <h1 class="hero-title">Sumatra Barat</h1>
+    </div>
+  </section>
+
+  <!-- SEARCH -->
+  <main class="container main">
+    <div class="search-row">
+      <input id="searchInput" type="text" placeholder="Cari wisata..." />
+      <p id="notFound" class="notfound hide">Wisata tidak ditemukan</p>
+    </div>
+
+    <!-- CARDS -->
+    <section id="cardsContainer" class="cards-grid" aria-live="polite"></section>
+
+    <!-- FAVORITE SECTION -->
+    <section id="favSection" class="panel hide">
+      <h2>Tempat Wisata Favorite Saya</h2>
+      <div id="favList" class="cards-grid"></div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontakSection" class="panel hide">
+      <h2>Kritik & Saran</h2>
+      <form id="kontakForm" class="form">
+        <input id="inputNama" type="text" placeholder="Nama Pengguna" required />
+        <input id="inputEmail" type="email" placeholder="Email" required />
+        <textarea id="inputPesan" placeholder="Pesan atau Saran" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Kirim</button>
+      </form>
+      <p id="kontakInfo" class="muted"></p>
+    </section>
+  </main>
+
+  <!-- MODAL DETAIL -->
+  <div id="detailModal" class="modal hide" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button id="modalClose" class="modal-close" aria-label="Tutup">×</button>
+      <img id="modalImg" src="" alt="gambar wisata" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalLoc" class="muted"></p>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Info Pariwisata. All rights reserved</p>
+      <p class="muted">📧 infopariwisata@gmail.com • 📞 +62 857-2775-3086</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
